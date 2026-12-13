@@ -7,11 +7,11 @@ Claude skills that hold Jia Wei's design laws. Install them and Claude follows t
 
 ## Install
 
-One line, for every project on your computer:
-
 ```sh
-npx skills add jiaweing/skills -g -a claude-code -y
+npx skills add jiaweing/skills
 ```
+
+It asks where to install. Add `-g -a claude-code -y` to skip the questions and install for every project, in `~/.claude/skills`.
 
 Or copy the folders yourself:
 
