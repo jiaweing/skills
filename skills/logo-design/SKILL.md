@@ -5,14 +5,25 @@ description: Laws of good logos, such as one idea, one colour, readable at 16 px
 
 # Logo design
 
+![Logo design: one idea, one colour, readable at 16 px](assets/banner.webp)
+
 Apply every law below when you draw or judge a logo.
 
-## Worked examples
+## Examples
 
-- A keyboard app named after a flower: four round petals around a keycap centre. The flower and the keycap are one black and white shape. Better than a flower with a face, or a bud that says nothing about keyboards.
-- A screen recorder whose name starts with "b": a lowercase b whose bowl is a camera lens. Better than a stage curtain, or a heavy capital B drawn as a whole camera.
-- A wordmark: redrawn from a system font into the rounded font the app itself uses.
-- Installer art: the black and white mark, large. Better than a colourful cartoon scene with characters.
+Live logos that follow these laws, drawn from each product's own logo files.
+
+![The Orchard mark in black and in white, its app icon, and the mark from 64 down to 16 px](assets/orchard-mark.png)
+
+[Orchard](https://orchard.jiaweing.com/brand/), a Windows app for Apple keyboards, trackpads and mice. Laws 1, 3, 4 and 5: four petals around one keycap make one shape, it flips between black and white, the hole stays open at 16 px, and the app icon has padding on every side.
+
+![The Backstage mark in black and in white, its app icon, the lockup with the name, and the mark from 48 down to 16 px](assets/backstage-mark.png)
+
+[Backstage](https://backstage.amajor.ai/brand), a screen recorder and editor. Laws 2, 4 and 7: a curtain drawn aside and a round record light together make the b of the name, a second cut with a wider gap serves 32 px and under, and the name is set in the product's own headline font.
+
+![Installer art before and after: a cartoon scene with characters, then the mark and the name above a plain keyboard, in light and in dark](assets/installer-before-after.png)
+
+[Orchard's installer](https://github.com/jiaweing/orchard), before and after. Law 6: the cartoon scene with characters went. The mark now leads, in black and white, in a light and a dark version.
 
 ## 1. One idea
 
@@ -23,9 +34,9 @@ Apply every law below when you draw or judge a logo.
 ## 2. Tie it to the product
 
 - Start from a letter of the name or one object from the product.
-- Do: a "b" that is also a lens, for a screen recorder whose name starts with "b".
+- Do: a "b" whose bowl is a record light, for a screen recorder whose name starts with "b".
 - Don't: an abstract swirl, a hexagon, a spark, or a shape that could sit on any product.
-- Don't: illustrate the name literally. A screen recorder with a theatre name does not need a curtain.
+- Don't: draw the name as a whole picture. A screen recorder with a theatre name does not need a stage, seats and spotlights. One curtain edge inside the letter is enough.
 
 ## 3. One colour first
 

@@ -5,9 +5,27 @@ description: Laws of clean UI and UX, such as no borders, no shadows, small padd
 
 # Clean UI
 
+![Clean UI: no borders, no shadows, clear hierarchy](assets/banner.webp)
+
 Apply every law below when you build or review an interface. Keep the product's own fonts, colours and components, and apply the laws inside them.
 
 The bar for a launch, update or landing page: a strong theme, custom display type, illustrated scenes, a story in chapters and interactive moments. A template with new colours does not pass.
+
+## Examples
+
+Screenshots of live sites that follow these laws.
+
+![Six feature cards on the Orchard site, in light and in dark](assets/orchard-cards.webp)
+
+[Orchard](https://orchard.jiaweing.com), a Windows app for Apple keyboards, trackpads and mice. Laws 1 and 8: each card is a fill on the page with no border and no shadow, and each icon has room inside its chip.
+
+![The writing and work lists on jiaweing.com, on desktop in light and on a phone in dark](assets/jiaweing-lists.webp)
+
+[jiaweing.com](https://jiaweing.com), a personal site, in its Classic style. Laws 3 and 4: each section is a small heading with its count on the same row, then the rows straight on the page with no card around them.
+
+![The Witching Hour launch page, on desktop and on a phone](assets/ryu-witching-hour.webp)
+
+[The Witching Hour](https://ryuhq.com/witching-hour), the launch page for an update to Ryu, an AI agent app. The launch page bar: one strong theme, custom display type, an illustrated scene and a story told in stops. The hard offset shadows on its buttons belong to the theme. They are not a pattern for product screens.
 
 ## 1. No borders, no shadows
 
