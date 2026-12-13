@@ -15,6 +15,14 @@ The bar for a launch, update or landing page: a strong theme, custom display typ
 
 Screenshots of live sites that follow these laws.
 
+![The filters and the first tools in the Update Night directory, in light and in dark](assets/update-night-directory.webp)
+
+[Update Night](https://app.updatenight.com/directory), a social network for builders, on its directory of tools. Laws 3 and 4: each filter is a label in normal case with its count beside it, and the tools sit straight on the page with no card around each one.
+
+![Stat tiles on the Titan Statistics page, in light and in dark](assets/titan-stats.webp)
+
+[Titan](https://hype.titan.tf/stats), a network of custom Team Fortress 2 servers, on its Statistics page. Laws 1, 2 and 3: each figure is a fill tile with no border and no shadow, the padding is small, and the number is larger than its label.
+
 ![Six feature cards on the Orchard site, in light and in dark](assets/orchard-cards.webp)
 
 [Orchard](https://orchard.jiaweing.com), a Windows app for Apple keyboards, trackpads and mice. Laws 1 and 8: each card is a fill on the page with no border and no shadow, and each icon has room inside its chip.
@@ -23,9 +31,9 @@ Screenshots of live sites that follow these laws.
 
 [jiaweing.com](https://jiaweing.com), a personal site, in its Classic style. Laws 3 and 4: each section is a small heading with its count on the same row, then the rows straight on the page with no card around them.
 
-![The Witching Hour launch page, on desktop and on a phone](assets/ryu-witching-hour.webp)
+![The price card on the Backstage site in light, and its questions in dark](assets/backstage-pricing.webp)
 
-[The Witching Hour](https://ryuhq.com/witching-hour), the launch page for an update to Ryu, an AI agent app. The launch page bar: one strong theme, custom display type, an illustrated scene and a story told in stops. The hard offset shadows on its buttons belong to the theme. They are not a pattern for product screens.
+[Backstage](https://backstage.amajor.ai), an open-source design, screen recording and video app. Laws 1 and 3: the price is far larger than its label, one dark button is the primary action, and the questions are rows with no lines between them, where only the open one gets a fill.
 
 ## 1. No borders, no shadows
 

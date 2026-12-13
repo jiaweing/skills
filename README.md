@@ -9,12 +9,16 @@ Two Claude skills for design work: clean interfaces and simple logos. Install th
 **[clean-ui](skills/clean-ui/SKILL.md)** is for interfaces: no borders, no shadows, small padding, clear hierarchy, clean drawers, real colour, no placeholders.
 
 <p>
+<a href="skills/clean-ui/SKILL.md#examples"><img src="assets/clean-ui-update-night.webp" alt="Filters and tools in the Update Night directory" width="32%"></a>
+<a href="skills/clean-ui/SKILL.md#examples"><img src="assets/clean-ui-titan.webp" alt="Stat tiles on the Titan Statistics page" width="32%"></a>
 <a href="skills/clean-ui/SKILL.md#examples"><img src="assets/clean-ui-orchard.webp" alt="Feature cards on the Orchard site" width="32%"></a>
-<a href="skills/clean-ui/SKILL.md#examples"><img src="assets/clean-ui-jiaweing.webp" alt="Lists on jiaweing.com" width="32%"></a>
-<a href="skills/clean-ui/SKILL.md#examples"><img src="assets/clean-ui-ryu.webp" alt="The Witching Hour launch page for Ryu" width="32%"></a>
+</p>
+<p>
+<a href="skills/clean-ui/SKILL.md#examples"><img src="assets/clean-ui-jiaweing.webp" alt="Lists on jiaweing.com" width="49%"></a>
+<a href="skills/clean-ui/SKILL.md#examples"><img src="assets/clean-ui-backstage.webp" alt="The price card on the Backstage site" width="49%"></a>
 </p>
 
-From live sites: borderless cards from [Orchard](https://orchard.jiaweing.com), a Windows app for Apple keyboards; lists with no cards from [jiaweing.com](https://jiaweing.com), a personal site; and the [Witching Hour](https://ryuhq.com/witching-hour) launch page for Ryu, an AI agent app.
+From live sites: filters with their counts from [Update Night](https://app.updatenight.com/directory), a social network for builders; borderless stat tiles from [Titan](https://hype.titan.tf/stats), a network of Team Fortress 2 servers; borderless cards from [Orchard](https://orchard.jiaweing.com), a Windows app for Apple keyboards; lists with no cards from [jiaweing.com](https://jiaweing.com), a personal site; and a price larger than its label from [Backstage](https://backstage.amajor.ai), an open-source design and video app.
 
 ## logo-design
 
