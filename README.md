@@ -29,10 +29,23 @@ From live sites: filters with their counts from [Update Night](https://app.updat
 <p>
 <a href="skills/logo-design/SKILL.md#examples"><img src="assets/logo-orchard.webp" alt="The Orchard mark" width="32%"></a>
 <a href="skills/logo-design/SKILL.md#examples"><img src="assets/logo-backstage.webp" alt="The Backstage mark" width="32%"></a>
-<a href="skills/logo-design/SKILL.md#examples"><img src="assets/logo-installer.webp" alt="The Orchard installer art" width="32%"></a>
+<a href="skills/logo-design/SKILL.md#examples"><img src="assets/logo-amajor.webp" alt="The A Major mark" width="32%"></a>
+</p>
+<p>
+<a href="skills/logo-design/SKILL.md#examples"><img src="assets/logo-update-night.webp" alt="The Update Night mark" width="32%"></a>
+<a href="skills/logo-design/SKILL.md#examples"><img src="assets/logo-alchemy.webp" alt="The Alchemy mark" width="32%"></a>
+<a href="skills/logo-design/SKILL.md#examples"><img src="assets/logo-renown.webp" alt="The Renown mark" width="32%"></a>
+</p>
+<p>
+<a href="skills/logo-design/SKILL.md#examples"><img src="assets/logo-aot.webp" alt="The Attack on Teufort mark" width="49%"></a>
+<a href="skills/logo-design/SKILL.md#examples"><img src="assets/logo-megacharged.webp" alt="The Megacharged mark" width="49%"></a>
+</p>
+<p>
+<a href="skills/logo-design/SKILL.md#examples"><img src="assets/logo-family.webp" alt="Eight product marks in one row" width="49%"></a>
+<a href="skills/logo-design/SKILL.md#examples"><img src="assets/logo-installer.webp" alt="The Orchard installer art" width="49%"></a>
 </p>
 
-From live products: [Orchard](https://orchard.jiaweing.com/brand/), a Windows app for Apple keyboards, with petals around a keycap; [Backstage](https://backstage.amajor.ai/brand), a screen recorder, with a curtain and a record light that make a b; and Orchard's installer art, before and after.
+From live products: [Orchard](https://orchard.jiaweing.com/brand/), a Windows app for Apple keyboards, with petals around a keycap; [Backstage](https://backstage.amajor.ai/brand), a screen recorder, with a curtain and a record light that make a b; [A Major](https://amajor.ai/brand), a software company, with a star for the A in a fold for the M; [Update Night](https://app.updatenight.com/brand-kit), a social network for builders, with an arrow up under a crescent moon; [Alchemy](https://alchemy.titan.tf/brand), game server hosting, with a slime and one bubble; [Renown](https://renown.tf/brand), a co-op mode for Team Fortress 2, with an award rosette that reads as an R; [Attack on Teufort](https://aot.titan.tf), a Team Fortress 2 mod, with one fort tower; and [Megacharged](https://mc.jiaweing.com/brand), a field guide to the game mo.co, with three claws cut out of a tile. Then all eight in one row, and Orchard's installer art, before and after.
 
 ## Install
 

@@ -21,6 +21,34 @@ Live logos that follow these laws, drawn from each product's own logo files.
 
 [Backstage](https://backstage.amajor.ai/brand), a screen recorder and editor. Laws 2, 4 and 7: a curtain drawn aside and a round record light together make the b of the name, a second cut with a wider gap serves 32 px and under, and the name is set in the product's own headline font.
 
+![The A Major mark in black and in white, its app icon, the lockup with the name, and the mark from 64 down to 16 px](assets/amajor-mark.png)
+
+[A Major](https://amajor.ai/brand), a software company. Laws 1, 2, 5 and 7: a star for the A sits in an open fold for the M, the app icon has padding on every side, and in the lockup the mark sits left of the name and stands a little taller than the letters.
+
+![The Update Night mark in black and in white, its app icon, and the mark from 64 down to 16 px](assets/update-night-mark.png)
+
+[Update Night](https://app.updatenight.com/brand-kit), a social network for builders with a weekly tech newsletter. Laws 1, 3 and 4: an arrow pointing up under a crescent moon, for new versions every night. Both are solid shapes in one colour, and the gap between them stays open at 16 px.
+
+![The Alchemy mark in black and in white, its app icon, the lockup with the name, and the mark from 64 down to 16 px](assets/alchemy-mark.png)
+
+[Alchemy](https://alchemy.titan.tf/brand), open-source game server hosting. Laws 1, 3 and 4: a slime with one bubble above it. It comes in black or white only, and its two eyes stay open at 16 px.
+
+![The Renown mark in black and in white, and the mark from 64 down to 16 px](assets/renown-mark.png)
+
+[Renown](https://renown.tf/brand), a co-op mode for Team Fortress 2. Laws 1, 2 and 4: an award rosette that reads as the R of the name, drawn as one solid shape, and the star in it stays open at 16 px.
+
+![The Attack on Teufort mark in black and in white, its app icon, and the mark from 64 down to 16 px](assets/aot-mark.png)
+
+[Attack on Teufort](https://aot.titan.tf), a Team Fortress 2 mod that brings its robot mode to every map. Laws 2, 4 and 5: one fort tower, for a name with a fort in it. The slit stays open at 16 px, and the app icon has padding on every side.
+
+![The Megacharged mark in black and in white, the lockup with the name, and the mark from 64 down to 16 px](assets/megacharged-mark.png)
+
+[Megacharged](https://mc.jiaweing.com/brand), an unofficial field guide to the game mo.co. Laws 1, 3 and 7: three claw marks cut out of one tile, so the background shows through them. It is one ink, black or white, and the name is set in the site's own font with the mark on its left.
+
+![Eight product marks in one row at one height, in black and in white, then all eight at 24 px](assets/family-row.png)
+
+The eight marks above in one row, all from [one maker](https://jiaweing.com). Law 8: each is a solid shape in one colour, they sit together at one height, and each can still be told apart at 24 px.
+
 ![Installer art before and after: a cartoon scene with characters, then the mark and the name above a plain keyboard, in light and in dark](assets/installer-before-after.png)
 
 [Orchard's installer](https://github.com/jiaweing/orchard), before and after. Law 6: the cartoon scene with characters went. The mark now leads, in black and white, in a light and a dark version.
