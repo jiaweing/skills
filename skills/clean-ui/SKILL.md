@@ -1,13 +1,13 @@
 ---
 name: clean-ui
-description: Jia Wei's laws of clean UI and UX. Use when designing, building, restyling or reviewing any interface (web, desktop or mobile), including layouts, cards, lists, drawers, sheets, dialogs, loading states, labels, fonts, colour, icons and interface copy. Also use before shipping UI work, to check it against the laws.
+description: Laws of clean UI and UX, such as no borders, no shadows, small padding, clear hierarchy and clean drawers. Use when designing, building, restyling or reviewing any interface (web, desktop or mobile), including layouts, cards, lists, drawers, sheets, dialogs, loading states, labels, fonts, colour, icons and interface copy. Also use before shipping UI work, to check it against the laws.
 ---
 
 # Clean UI
 
 Apply every law below when you build or review an interface. Keep the product's own fonts, colours and components, and apply the laws inside them.
 
-The bar is the Witching Hour update page at ryuhq.com/witching-hour: a strong theme, custom display type, illustrated scenes, a story in chapters and interactive moments. A template with new colours does not pass.
+The bar for a launch, update or landing page: a strong theme, custom display type, illustrated scenes, a story in chapters and interactive moments. A template with new colours does not pass.
 
 ## 1. No borders, no shadows
 
@@ -47,7 +47,9 @@ Separate things with fill, spacing and type weight.
 ## 4. Cards and sections
 
 - Cards have no borders.
-- Put a section straight on the page where you can: a heading, then its content, with no card around it. The Passport and Guestbook sections on jiaweing.com work this way.
+- Put a section straight on the page where you can: a heading, then its content, with no card around it.
+  - Do: a `Recent activity` heading with the list right under it.
+  - Don't: the same list inside a card that repeats the heading.
 - Don't: nest a card inside a card inside a panel.
 - Make secondary content collapsible. Keep advanced and developer content collapsed by default.
 

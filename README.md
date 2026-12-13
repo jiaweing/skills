@@ -1,6 +1,6 @@
 # skills
 
-Claude skills that hold Jia Wei's design laws. Install them and Claude follows the laws whenever it designs or reviews.
+Two Claude skills for design work: clean interfaces and simple logos. Install them and Claude follows the rules whenever it designs or reviews.
 
 - **[clean-ui](skills/clean-ui/SKILL.md)** for interfaces: no borders, no shadows, small padding, clear hierarchy, clean drawers, real colour, no placeholders.
 - **[logo-design](skills/logo-design/SKILL.md)** for logos, app icons and wordmarks: one idea, one colour, readable at 16 px, padded, with a matching rounded wordmark.

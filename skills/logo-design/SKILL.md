@@ -1,31 +1,31 @@
 ---
 name: logo-design
-description: Jia Wei's laws of good logos. Use when designing, redrawing, comparing or reviewing a logo, mark, app icon, favicon, tray icon or wordmark, and when making installer art, README headers or brand kit pages built from a logo.
+description: Laws of good logos, such as one idea, one colour, readable at 16 px, padded, with a matching wordmark. Use when designing, redrawing, comparing or reviewing a logo, mark, app icon, favicon, tray icon or wordmark, and when making installer art, README headers or brand kit pages built from a logo.
 ---
 
 # Logo design
 
 Apply every law below when you draw or judge a logo.
 
-## The picks these laws come from
+## Worked examples
 
-- Orchard, "Keycap bloom": four round petals around a key-shaped centre. A flower for the name and a keycap for the keyboard app, in one black and white shape. Picked over a flower with a face and a tulip bud.
-- Backstage, the small "b": a lowercase b whose bowl is a camera lens. Picked over a peeking curtain and a heavier capital B drawn as a camera.
-- The Orchard wordmark: redrawn from a system font into Allo Round, the rounded font the app itself uses.
-- Installer art: the black and white keycap mark, picked over a colourful cartoon scene with characters.
+- A keyboard app named after a flower: four round petals around a keycap centre. The flower and the keycap are one black and white shape. Better than a flower with a face, or a bud that says nothing about keyboards.
+- A screen recorder whose name starts with "b": a lowercase b whose bowl is a camera lens. Better than a stage curtain, or a heavy capital B drawn as a whole camera.
+- A wordmark: redrawn from a system font into the rounded font the app itself uses.
+- Installer art: the black and white mark, large. Better than a colourful cartoon scene with characters.
 
 ## 1. One idea
 
 - A mark says one thing. If it needs explaining in two sentences, cut one.
-- Do: join two meanings in one shape. Petals plus a keycap.
+- Do: join two meanings in one shape. Petals around a keycap, for a keyboard app named after a flower.
 - Don't: a mascot holding a keyboard under a tree.
 
 ## 2. Tie it to the product
 
 - Start from a letter of the name or one object from the product.
-- Do: a "b" that is also a lens, for a screen recorder called Backstage.
+- Do: a "b" that is also a lens, for a screen recorder whose name starts with "b".
 - Don't: an abstract swirl, a hexagon, a spark, or a shape that could sit on any product.
-- Don't: illustrate the name literally. Backstage is not a curtain.
+- Don't: illustrate the name literally. A screen recorder with a theatre name does not need a curtain.
 
 ## 3. One colour first
 
@@ -64,8 +64,8 @@ Apply every law below when you draw or judge a logo.
 
 ## 7. A matching wordmark
 
-- Set the name in a rounded font whose curves match the mark. Use the product's own interface font when it has one.
-- Do: Orchard set in Allo Round Semibold, the font the app uses.
+- Set the name in a rounded font whose curves match the mark.
+- Do: use the rounded font the app's own interface uses, in a semibold weight.
 - Don't: leave the name in a system font such as Segoe UI or Arial.
 - Don't: cursive or serif italic wordmarks.
 - Write the name one way everywhere.
